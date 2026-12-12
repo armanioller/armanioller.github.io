@@ -3,7 +3,7 @@
     version: "v1.0.0-beta.2",
     downloadUrl: "https://github.com/armanioller/BREU-releases/releases/latest/download/BREU-Setup-1.0.0-beta.2.exe",
     sizeMb: "84.5 MB",
-    sha256: "1b5f7a5b2747e224e354382d6a1e348ccd102126a8e3955d66702fcc8e86724c"
+    sha256: "357440295b6dd96d67f877fb242e56ebca2f8dc523a6d60e104ef7d6541a7dbd"
   };
 
   const I18N = {
