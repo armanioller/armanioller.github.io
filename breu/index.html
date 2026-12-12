@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BREU — Mensageiro leve e moderno para o Second Life</title>
+  <meta name="description" content="BREU é um mensageiro leve, rápido e moderno para o Second Life: IM com tradução neural, 0% GPU no chat, Provador 3D, HUDs clicáveis, Friend Cam P2P criptografada e plugins oficiais assinados." />
+  <meta name="theme-color" content="#090b0f" />
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://armanioller.github.io/breu/" />
+  <meta property="og:title" content="BREU — Second Life Messenger" />
+  <meta property="og:description" content="Mensageiro leve e moderno para o Second Life com 0% GPU no chat, Provador 3D, Friend Cam P2P criptografada, rádio da land e plugins oficiais assinados." />
+  <meta property="og:image" content="https://armanioller.github.io/breu/assets/breu-app-icon.png" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="canonical" href="https://armanioller.github.io/breu/" />
+  <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
+  <link rel="icon" type="image/png" href="./assets/breu-app-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Architectural Background Grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="BREU">
+        <img src="./assets/breu-app-icon.png" alt="BREU" class="brand-icon" />
+        <span class="brand-name">BREU</span>
+        <span class="brand-tag" data-i18n="nav.betaTag">BETA</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#showcase" data-i18n="nav.showcase">Capturas</a>
+        <a href="#features" data-i18n="nav.features">Recursos</a>
+        <a href="#plugins" data-i18n="nav.plugins">Plugins</a>
+        <a href="#security" data-i18n="nav.security">Segurança</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="pt">PT</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+        <a class="btn btn-primary btn-sm js-download-link" href="https://github.com/armanioller/BREU-releases/releases/latest/download/BREU-Setup-1.0.0-beta.2.exe">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          <span data-i18n="nav.download">Baixar</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="dot"></span>
+            <span class="js-version-badge">v1.0.0-beta.2</span>
+            <span class="sep">•</span>
+            <span data-i18n="hero.platform">Windows 10 / 11 (64-bit)</span>
+            <span class="sep">•</span>
+            <span data-i18n="hero.free">100% Grátis</span>
+          </div>
+
+          <h1 data-i18n="hero.title">O mensageiro que o Second Life sempre mereceu.</h1>
+
+          <p class="hero-lead" data-i18n="hero.subtitle">
+            Converse com amigos, ouça a rádio da land, experimente looks no Provador 3D, use suas HUDs e transmita sua Friend Cam P2P criptografada — tudo com 0% de GPU no modo chat.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg js-download-link" href="https://github.com/armanioller/BREU-releases/releases/latest/download/BREU-Setup-1.0.0-beta.2.exe">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+              <span data-i18n="hero.ctaPrimary">Baixar BREU para Windows</span>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#showcase">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14"/><path d="M8 20h8M12 18v2"/></svg>
+              <span data-i18n="hero.ctaSecondary">Ver o app por dentro</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="meta-item"><strong class="js-file-size">84.9 MB</strong> <span data-i18n="hero.metaInstaller">Instalador próprio (.exe)</span></span>
+            <span class="sep">•</span>
+            <span class="meta-item" data-i18n="hero.metaNoDeps">Sem dependências extras</span>
+            <span class="sep">•</span>
+            <a class="meta-link" href="https://github.com/armanioller/BREU-releases/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="hero.metaNotes">Notas da versão ↗</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-val">0%</span>
+              <span class="metric-lbl" data-i18n="metrics.gpu">GPU no modo chat</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">AES-256</span>
+              <span class="metric-lbl" data-i18n="metrics.p2p">Friend Cam P2P</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">3</span>
+              <span class="metric-lbl" data-i18n="metrics.langs">Idiomas nativos</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">ECDSA</span>
+              <span class="metric-lbl" data-i18n="metrics.plugins">Plugins assinados</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="mascot-stage">
+            <div class="stage-corner tl"></div>
+            <div class="stage-corner tr"></div>
+            <div class="stage-corner bl"></div>
+            <div class="stage-corner br"></div>
+            <div class="stage-label-top">
+              <span>BREU // SL CLIENT</span>
+              <span class="stage-status"><span class="dot-green"></span> <span data-i18n="hero.stageOnline">Online no Second Life</span></span>
+            </div>
+            <div class="mascot-glow" aria-hidden="true"></div>
+            <img src="./assets/breu-mascot-full.png" alt="Mascote oficial do BREU" class="mascot-img" />
+            <div class="stage-footer">
+              <div class="stage-pill">
+                <span class="pill-k" data-i18n="hero.pillEngine">Motor</span>
+                <span class="pill-v">OpenGL 3D + SL Native</span>
+              </div>
+              <div class="stage-pill">
+                <span class="pill-k" data-i18n="hero.pillBy">Criação</span>
+                <span class="pill-v">By Armani Oller</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Real Screenshots Showcase -->
+    <section id="showcase" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="showcase.kicker">INTERFACE REAL</span>
+          <h2 data-i18n="showcase.title">Feito para ficar aberto o dia todo.</h2>
+          <p data-i18n="showcase.subtitle">Design escuro 100% quadrado, nítido e sem poluição visual — com toda a nostalgia do MSN somada a recursos reais do Second Life.</p>
+        </div>
+
+        <div class="showcase-shell">
+          <div class="showcase-tabs" role="tablist">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-shot="contacts">
+              <span class="tab-idx">01</span>
+              <span class="tab-text" data-i18n="showcase.tabContacts">Contatos & Status</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-shot="im">
+              <span class="tab-idx">02</span>
+              <span class="tab-text" data-i18n="showcase.tabIm">IM + 3D & Friend Cam</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-shot="local">
+              <span class="tab-idx">03</span>
+              <span class="tab-text" data-i18n="showcase.tabLocal">Chat Local & Land</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-shot="plugins">
+              <span class="tab-idx">04</span>
+              <span class="tab-text" data-i18n="showcase.tabPlugins">Plugins & Mobile</span>
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-shot="profile">
+              <span class="tab-idx">05</span>
+              <span class="tab-text" data-i18n="showcase.tabProfile">Perfil Integrado</span>
+            </button>
+          </div>
+
+          <div class="showcase-stage">
+            <div class="shot-frame" id="shotTrigger" role="button" tabindex="0" aria-label="Zoom screenshot">
+              <img id="shotImg" src="./assets/shot-contacts.png" alt="BREU Screenshot" />
+              <span class="zoom-hint" data-i18n="showcase.zoomHint">Clique para ampliar</span>
+            </div>
+            <div class="shot-info">
+              <span class="shot-badge" id="shotBadge">01 / 05</span>
+              <h3 id="shotTitle">Contatos, 10 status e música ao vivo</h3>
+              <p id="shotDesc">Organize favoritos, veja quem está usando BREU, compartilhe sua frase rápida com emojis e exiba automaticamente o que você está ouvindo.</p>
+              <ul class="shot-bullets" id="shotBullets"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features Grid -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="features.kicker">RECURSOS PRINCIPAIS</span>
+          <h2 data-i18n="features.title">Tudo o que você usa no SL, sem o peso de um viewer gigante.</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3 data-i18n="features.f1Title">Ultraleve (0% GPU no chat)</h3>
+            <p data-i18n="features.f1Desc">Fique online no Second Life o dia inteiro trabalhando ou jogando outras coisas. O motor OpenGL 3D só liga quando você abre o Provador ou a cena 3D.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/></svg>
+            </div>
+            <h3 data-i18n="features.f2Title">Mochila, Provador 3D & HUDs</h3>
+            <p data-i18n="features.f2Desc">Veja todos os itens de cada outfit (skin, shape, alphas, roupas e anexos mesh), experimente no estúdio 3D com partículas orbitantes e clique nas suas HUDs SL.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14"/></svg>
+            </div>
+            <h3 data-i18n="features.f3Title">Friend Cam P2P Criptografada</h3>
+            <p data-i18n="features.f3Desc">Transmita um recorte ao vivo do seu avatar para amigos pela Internet em P2P com criptografia AES-256-GCM em RAM, duplo consentimento de IP e envio de fotos no IM.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <h3 data-i18n="features.f4Title">Rádio da Land & Tocando Agora</h3>
+            <p data-i18n="features.f4Desc">Ouça o stream de áudio da região com controle de volume integrado e mostre automaticamente no seu perfil a música que está tocando no seu PC.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <h3 data-i18n="features.f5Title">Social estilo MSN no SL</h3>
+            <p data-i18n="features.f5Desc">Nudge com miado real do BREU, 10 status personalizados, auto-resposta, grupos, teleporte, pagar L$, fila para não-amigos e 5 temas de destaque em tempo real.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3 data-i18n="features.f6Title">Perfil, Inventário & Updates</h3>
+            <p data-i18n="features.f6Desc">Edite seu perfil SL, 1ª Vida, Interesses e Picks com upload de foto grátis (L$ 0), leia notecards, gerencie landmarks e atualize o BREU com 1 clique.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Signed Plugins -->
+    <section id="plugins" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="plugins.kicker">ECOSSISTEMA MODULAR</span>
+          <h2 data-i18n="plugins.title">Plugins oficiais assinados. Instale só o que quiser.</h2>
+          <p data-i18n="plugins.subtitle">Zero peso extra: cada módulo é baixado em 1 clique dentro do próprio BREU e verificado por assinatura criptográfica ECDSA P-256.</p>
+        </div>
+
+        <div class="plugins-grid">
+          <article class="plugin-card">
+            <div class="plugin-top">
+              <span class="plugin-badge" data-i18n="plugins.official">OFICIAL</span>
+              <span class="plugin-ver">v2.3.0</span>
+            </div>
+            <h3 data-i18n="plugins.p1Title">Tradutor Ao Vivo</h3>
+            <p data-i18n="plugins.p1Desc">100% gratuito com 8 motores neurais (Google, Bing, DeepL fallback e mais) em 29 idiomas. Ative por janela de IM ou Chat Público com memorização automática por contato.</p>
+            <div class="plugin-tags">
+              <span data-i18n="plugins.p1Tag1">29 idiomas</span>
+              <span data-i18n="plugins.p1Tag2">8 motores grátis</span>
+            </div>
+          </article>
+
+          <article class="plugin-card plugin-card-featured">
+            <div class="plugin-top">
+              <span class="plugin-badge" data-i18n="plugins.official">OFICIAL</span>
+              <span class="plugin-ver">v2.3.0</span>
+            </div>
+            <h3 data-i18n="plugins.p2Title">BREU Mobile Companion</h3>
+            <p data-i18n="plugins.p2Desc">Escaneie o QR Code + PIN no seu Wi-Fi e controle o BREU pelo celular: IMs, tradutor, Chat Local com Seguir, rádio da land tocando no celular, Friend Cam, HUDs e Modo Bandeja Silenciosa no PC.</p>
+            <div class="plugin-tags">
+              <span data-i18n="plugins.p2Tag1">QR + PIN no Wi-Fi</span>
+              <span data-i18n="plugins.p2Tag2">Bandeja Silenciosa</span>
+            </div>
+          </article>
+
+          <article class="plugin-card">
+            <div class="plugin-top">
+              <span class="plugin-badge" data-i18n="plugins.official">OFICIAL</span>
+              <span class="plugin-ver">v1.2.0</span>
+            </div>
+            <h3 data-i18n="plugins.p3Title">Modo Pânico (Boss Key)</h3>
+            <p data-i18n="plugins.p3Desc">Inspirado no clássico MSN Plus!: um atalho secreto global esconde instantaneamente todas as janelas, pausa o som e oculta até o ícone da bandeja do Windows — restaurando tudo com o mesmo atalho.</p>
+            <div class="plugin-tags">
+              <span data-i18n="plugins.p3Tag1">Atalho global</span>
+              <span data-i18n="plugins.p3Tag2">100% discreto</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security, Verification & System Requirements -->
+    <section id="security" class="section section-alt">
+      <div class="container">
+        <div class="security-grid">
+          <div class="sec-box">
+            <span class="section-kicker" data-i18n="security.kicker">TRANSPARÊNCIA & PRIVACIDADE</span>
+            <h2 data-i18n="security.title">Sua conta fala direto com o Second Life.</h2>
+            <ul class="sec-list">
+              <li>
+                <svg class="ico-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>
+                <span data-i18n="security.s1"><strong>Sem servidor intermediário:</strong> seu login vai direto aos servidores oficiais da Linden Lab. Nunca coletamos senhas nem conversas.</span>
+              </li>
+              <li>
+                <svg class="ico-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>
+                <span data-i18n="security.s2"><strong>Cofre DPAPI do Windows:</strong> contas salvas ficam criptografadas com chave exclusiva do seu usuário do Windows.</span>
+              </li>
+              <li>
+                <svg class="ico-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>
+                <span data-i18n="security.s3"><strong>Duplo consentimento na Friend Cam:</strong> nenhum IP é trocado nem frame enviado antes de ambos clicarem para assistir, com AES-256-GCM 100% em RAM.</span>
+              </li>
+              <li>
+                <svg class="ico-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>
+                <span data-i18n="security.s4"><strong>Plugins oficiais verificados:</strong> o BREU rejeita qualquer pacote sem assinatura digital oficial ECDSA P-256.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="spec-box">
+            <div class="spec-block">
+              <h3 data-i18n="security.reqTitle">Requisitos do Sistema</h3>
+              <dl class="spec-dl">
+                <div>
+                  <dt data-i18n="security.reqOsLabel">Sistema</dt>
+                  <dd>Windows 10 / 11 (64-bit)</dd>
+                </div>
+                <div>
+                  <dt data-i18n="security.reqDiskLabel">Tamanho</dt>
+                  <dd><span class="js-file-size">84.9 MB</span> (<span data-i18n="security.reqSelfContained">autocontido</span>)</dd>
+                </div>
+                <div>
+                  <dt data-i18n="security.reqGpuLabel">Vídeo</dt>
+                  <dd data-i18n="security.reqGpuVal">Qualquer PC para chat; OpenGL 3.3+ para 3D</dd>
+                </div>
+                <div>
+                  <dt data-i18n="security.reqLangLabel">Idiomas</dt>
+                  <dd>Português • English • Español</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="spec-block smartscreen-note">
+              <h4 data-i18n="security.smartTitle">Aviso do Windows SmartScreen no Beta</h4>
+              <p data-i18n="security.smartDesc">Como o BREU é um projeto independente recém-lançado em Beta, o Windows Defender pode exibir "O Windows protegeu o computador". Basta clicar em <strong>Mais informações</strong> → <strong>Executar assim mesmo</strong>.</p>
+            </div>
+
+            <div class="spec-block checksum-block">
+              <div class="checksum-top">
+                <span>SHA-256 (<span class="js-version-badge">v1.0.0-beta.2</span>)</span>
+                <button type="button" class="copy-btn" id="copyShaBtn" data-i18n="security.copySha">Copiar</button>
+              </div>
+              <code class="sha-code" id="shaValue">0614eb048d9e2a147d83cf635ac95e1c8fb295fd1dd00ef4b4a1a450263503d6</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container container-narrow">
+        <div class="section-head">
+          <span class="section-kicker">FAQ</span>
+          <h2 data-i18n="faq.title">Perguntas Frequentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq.q1">O BREU é gratuito? Precisa de código de convite?</summary>
+            <p data-i18n="faq.a1">Sim, o BREU é 100% gratuito e está em Beta Aberto — não precisa de código de convite. Basta baixar o instalador, entrar com sua conta do Second Life e usar.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">Preciso desinstalar o Firestorm ou o viewer oficial?</summary>
+            <p data-i18n="faq.a2">Não! O BREU é instalado na sua pasta de usuário e convive normalmente com qualquer outro viewer. Você só não pode ficar logado com a mesma conta em dois clientes ao mesmo tempo (regra do próprio Second Life).</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">Como funcionam as atualizações do BREU?</summary>
+            <p data-i18n="faq.a3">O BREU verifica automaticamente novas versões no GitHub Releases oficial e permite atualizar com 1 clique mantendo todas as suas configurações, histórico e plugins intactos.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q4">Existe versão para Linux ou macOS?</summary>
+            <p data-i18n="faq.a4">Nesta fase Beta o foco está 100% no Windows 10/11 para garantir máxima estabilidade e desempenho 3D. Uma versão nativa para Linux e macOS está no nosso roadmap futuro após a v1.0.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q5">Encontrei um bug ou quero sugerir algo — como falar com o criador?</summary>
+            <p data-i18n="faq.a5">Dentro do próprio BREU existe o botão "Reportar Bug" no topo da janela: ele envia um Notecard organizado direto para Armani Oller dentro do Second Life.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div class="cta-left">
+          <img src="./assets/breu-app-icon.png" alt="BREU" class="cta-icon" />
+          <div>
+            <h2 data-i18n="cta.title">Pronto para entrar no BREU?</h2>
+            <p data-i18n="cta.subtitle">Baixe agora gratuitamente, instale em segundos e leve a leveza de volta ao seu Second Life.</p>
+          </div>
+        </div>
+        <a class="btn btn-primary btn-lg js-download-link" href="https://github.com/armanioller/BREU-releases/releases/latest/download/BREU-Setup-1.0.0-beta.2.exe">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          <span data-i18n="cta.button">Baixar BREU Agora</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>BREU</strong>
+        <span class="sep">•</span>
+        <span>By Armani Oller</span>
+        <span class="sep">•</span>
+        <span class="js-version-badge">v1.0.0-beta.2</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/armanioller/BREU-releases/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+        <a href="#security" data-i18n="nav.security">Segurança</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="container footer-disclaimer">
+      <p data-i18n="footer.disclaimer">BREU é um mensageiro independente criado por Armani Oller para a comunidade do Second Life. Second Life e Linden Lab são marcas registradas da Linden Research, Inc. Este projeto não é afiliado nem endossado pela Linden Research, Inc.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Screenshots -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true">
+      <div class="lightbox-bar">
+        <span id="lightboxCaption">BREU</span>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="BREU Preview" />
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
