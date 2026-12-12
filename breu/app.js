@@ -2,8 +2,8 @@
   const RELEASE_FALLBACK = {
     version: "v1.0.0-beta.2",
     downloadUrl: "https://github.com/armanioller/BREU-releases/releases/latest/download/BREU-Setup-1.0.0-beta.2.exe",
-    sizeMb: "84.4 MB",
-    sha256: "93964b4222d86345fbc60bca54908518a724ea1737ebe83d876fb2f68621eec7"
+    sizeMb: "84.5 MB",
+    sha256: "1b5f7a5b2747e224e354382d6a1e348ccd102126a8e3955d66702fcc8e86724c"
   };
 
   const I18N = {
@@ -98,11 +98,11 @@
           plugins: {
             idx: "05 / 06",
             file: "plugins.png",
-            title: "Plugins Oficiais Assinados + Mobile Companion",
-            desc: "Ative somente o que você usa. Baixe módulos oficiais direto no catálogo interno e leve o BREU para o celular pela sua rede Wi-Fi com QR Code + PIN.",
+            title: "Plugins Oficiais Assinados + Mobile Companion (Rede Local)",
+            desc: "Ative somente o que você usa. Baixe módulos oficiais direto no catálogo interno e use o BREU pelo celular na sua própria rede Wi-Fi local (LAN) via QR Code + PIN.",
             bullets: [
               "Tradutor Ao Vivo grátis com 8 motores neurais e 29 idiomas",
-              "Mobile Companion com rádio no celular e Modo Bandeja Silenciosa no PC",
+              "Mobile Companion somente na rede Wi-Fi local (mesma rede do PC) com rádio no celular e Bandeja Silenciosa",
               "Modo Pânico (Boss Key) que oculta tudo instantaneamente"
             ]
           },
@@ -144,9 +144,9 @@
         p1Desc: "100% gratuito com 8 motores neurais em 29 idiomas. Ative por janela de IM ou Chat Público com memorização automática por contato.",
         p1Tag1: "29 idiomas",
         p1Tag2: "8 motores grátis",
-        p2Title: "BREU Mobile Companion",
-        p2Desc: "Escaneie o QR Code + PIN no seu Wi-Fi e controle o BREU pelo celular: IMs, tradutor, Chat Local com Seguir, rádio da land no celular, Friend Cam, HUDs e Modo Bandeja Silenciosa no PC.",
-        p2Tag1: "QR + PIN no Wi-Fi",
+        p2Title: "BREU Mobile Companion (Rede Local)",
+        p2Desc: "Funciona exclusivamente na sua rede Wi-Fi local (LAN — mesma rede do PC, sem servidor externo): escaneie o QR Code + PIN e use IMs, tradutor, Chat Local com Seguir, rádio da land no celular, Friend Cam, HUDs e Modo Bandeja Silenciosa no PC.",
+        p2Tag1: "Só rede Wi-Fi local (LAN)",
         p2Tag2: "Bandeja Silenciosa",
         p3Title: "Modo Pânico (Boss Key)",
         p3Desc: "Inspirado no clássico MSN Plus!: um atalho secreto global esconde instantaneamente todas as janelas, pausa o som e oculta até o ícone da bandeja do Windows — restaurando tudo com o mesmo atalho.",
@@ -286,11 +286,11 @@
           plugins: {
             idx: "05 / 06",
             file: "plugins.png",
-            title: "Signed Official Plugins + Mobile Companion",
-            desc: "Install only what you actually use. Download official modules right from the built-in catalog and use BREU from your phone over Wi-Fi via QR Code + PIN.",
+            title: "Signed Official Plugins + Mobile Companion (Local Wi-Fi)",
+            desc: "Install only what you actually use. Download official modules right from the built-in catalog and control BREU from your phone exclusively on your local Wi-Fi network (LAN) via QR Code + PIN.",
             bullets: [
               "Free Live Translator with 8 neural engines and 29 languages",
-              "Mobile Companion with phone audio radio & Silent PC Tray mode",
+              "Mobile Companion on local Wi-Fi only (same network as your PC) with phone radio & Silent PC Tray",
               "Panic Boss Key that hides everything in a millisecond"
             ]
           },
@@ -332,9 +332,9 @@
         p1Desc: "100% free with 8 neural translation engines across 29 languages. Toggle independently per IM or Public Chat with automatic per-contact memory.",
         p1Tag1: "29 languages",
         p1Tag2: "8 free engines",
-        p2Title: "BREU Mobile Companion",
-        p2Desc: "Scan the QR Code + PIN on your Wi-Fi to run BREU from your phone: IMs, translator, Local Chat + Follow, parcel radio on phone, Friend Cam, HUDs, and Silent PC Tray mode.",
-        p2Tag1: "Wi-Fi QR + PIN",
+        p2Title: "BREU Mobile Companion (Local Wi-Fi)",
+        p2Desc: "Works exclusively on your local Wi-Fi network (LAN — same network as your PC, no external server): scan the QR Code + PIN to use IMs, translator, Local Chat + Follow, parcel radio on phone, Friend Cam, HUDs, and Silent PC Tray mode.",
+        p2Tag1: "Local Wi-Fi only (LAN)",
         p2Tag2: "Silent PC Tray",
         p3Title: "Panic Mode (Boss Key)",
         p3Desc: "Inspired by classic MSN Plus!: one global hotkey instantly hides every window, mutes audio, and even removes the tray icon — restoring everything with the same shortcut.",
@@ -474,11 +474,11 @@
           plugins: {
             idx: "05 / 06",
             file: "plugins.png",
-            title: "Plugins Oficiales Firmados + Mobile Companion",
-            desc: "Instala solo lo que uses. Descarga módulos oficiales desde el catálogo interno y controla BREU desde tu celular en tu red Wi-Fi con QR + PIN.",
+            title: "Plugins Oficiales Firmados + Mobile Companion (Red Local)",
+            desc: "Instala solo lo que uses. Descarga módulos oficiales desde el catálogo interno y controla BREU desde tu celular exclusivamente en tu red Wi-Fi local (LAN) con QR + PIN.",
             bullets: [
               "Traductor en Vivo gratis con 8 motores neuronales y 29 idiomas",
-              "Mobile Companion con radio en el celular y Modo Bandeja Silenciosa en PC",
+              "Mobile Companion solo en red Wi-Fi local (misma red que tu PC) con radio móvil y Bandeja Silenciosa",
               "Modo Pánico (Boss Key) que oculta todo al instante"
             ]
           },
@@ -520,9 +520,9 @@
         p1Desc: "100% gratis con 8 motores neuronales en 29 idiomas. Control independiente por IM o Chat Público con memoria automática por contacto.",
         p1Tag1: "29 idiomas",
         p1Tag2: "8 motores gratis",
-        p2Title: "BREU Mobile Companion",
-        p2Desc: "Escanea el QR + PIN en tu Wi-Fi y usa BREU desde tu celular: IMs, traductor, Chat Local con Seguir, radio en el celular, Friend Cam, HUDs y Bandeja Silenciosa en PC.",
-        p2Tag1: "QR + PIN en Wi-Fi",
+        p2Title: "BREU Mobile Companion (Red Local)",
+        p2Desc: "Funciona exclusivamente en tu red Wi-Fi local (LAN — misma red que tu PC, sin servidor externo): escanea el QR + PIN y usa IMs, traductor, Chat Local con Seguir, radio en el celular, Friend Cam, HUDs y Bandeja Silenciosa en PC.",
+        p2Tag1: "Solo red Wi-Fi local (LAN)",
         p2Tag2: "Bandeja Silenciosa",
         p3Title: "Modo Pánico (Boss Key)",
         p3Desc: "Inspirado en el clásico MSN Plus!: un atajo global oculta instantáneamente todas las ventanas, silencia el audio y esconde hasta el icono de la bandeja de Windows.",
