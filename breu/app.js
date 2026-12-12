@@ -2,15 +2,16 @@
   const RELEASE_FALLBACK = {
     version: "v1.0.0-beta.2",
     downloadUrl: "https://github.com/armanioller/BREU-releases/releases/latest/download/BREU-Setup-1.0.0-beta.2.exe",
-    sizeMb: "84.9 MB",
-    sha256: "0614eb048d9e2a147d83cf635ac95e1c8fb295fd1dd00ef4b4a1a450263503d6"
+    sizeMb: "84.4 MB",
+    sha256: "93964b4222d86345fbc60bca54908518a724ea1737ebe83d876fb2f68621eec7"
   };
 
   const I18N = {
     pt: {
       htmlLang: "pt-BR",
+      mascotAlt: "Mascote oficial do BREU",
       pageTitle: "BREU — Mensageiro leve e moderno para o Second Life",
-      pageDesc: "BREU é um mensageiro leve, rápido e moderno para o Second Life: IM com tradução neural, 0% GPU no chat, Provador 3D, HUDs clicáveis, Friend Cam P2P criptografada e plugins oficiais assinados.",
+      pageDesc: "BREU é um mensageiro leve, rápido e moderno para o Second Life: IM com tradução neural, Nudge com miado real, 0% GPU no chat, Provador 3D, HUDs clicáveis, Friend Cam P2P criptografada e plugins oficiais assinados.",
       nav: {
         betaTag: "BETA",
         showcase: "Capturas",
@@ -24,15 +25,13 @@
         platform: "Windows 10 / 11 (64-bit)",
         free: "100% Grátis",
         title: "O mensageiro que o Second Life sempre mereceu.",
-        subtitle: "Converse com amigos, ouça a rádio da land, experimente looks no Provador 3D, use suas HUDs e transmita sua Friend Cam P2P criptografada — tudo com 0% de GPU no modo chat.",
+        subtitle: "Converse com amigos, mande Nudges com miado real, ouça a rádio da land, experimente looks no Provador 3D, use suas HUDs e compartilhe sua Friend Cam P2P criptografada — com 0% de GPU no modo chat.",
         ctaPrimary: "Baixar BREU para Windows",
-        ctaSecondary: "Ver o app por dentro",
+        ctaSecondary: "Ver telas do app",
         metaInstaller: "Instalador próprio (.exe)",
         metaNoDeps: "Sem dependências extras",
         metaNotes: "Notas da versão ↗",
-        stageOnline: "Online no Second Life",
-        pillEngine: "Motor",
-        pillBy: "Criação"
+        stageOnline: "Online no Second Life"
       },
       metrics: {
         gpu: "GPU no modo chat",
@@ -43,17 +42,18 @@
       showcase: {
         kicker: "INTERFACE REAL",
         title: "Feito para ficar aberto o dia todo.",
-        subtitle: "Design escuro 100% quadrado, nítido e sem poluição visual — com toda a nostalgia do MSN somada a recursos reais do Second Life.",
+        subtitle: "Capturas reais do BREU no idioma que você escolher — design escuro limpo, 100% quadrado e sem excesso de bordas.",
         tabContacts: "Contatos & Status",
-        tabIm: "IM + 3D & Friend Cam",
+        tabIm: "IM + Tradutor",
+        tabNudge: "Nudge (Miado)",
         tabLocal: "Chat Local & Land",
         tabPlugins: "Plugins & Mobile",
         tabProfile: "Perfil Integrado",
-        zoomHint: "Clique para ampliar",
+        zoomHint: "Clique na imagem acima para abrir em tela cheia",
         shots: {
           contacts: {
-            idx: "01 / 05",
-            img: "./assets/shot-contacts.png",
+            idx: "01 / 06",
+            file: "contacts.png",
             title: "Contatos, 10 status e música ao vivo",
             desc: "Organize favoritos, veja quem está online usando BREU, escreva sua frase rápida com emojis e exiba automaticamente a música que está tocando no seu PC.",
             bullets: [
@@ -63,19 +63,30 @@
             ]
           },
           im: {
-            idx: "02 / 05",
-            img: "./assets/shot-im.png",
+            idx: "02 / 06",
+            file: "im.png",
             title: "IM limpo com Tradutor, 3D sob demanda e Friend Cam",
             desc: "As conversas abrem sempre leves em modo texto. Quando quiser, ative a cena 3D compartilhada na mesma land ou a Friend Cam P2P criptografada com 1 clique.",
             bullets: [
               "Tradução neural inline por conversa e envio rápido de L$ / TP",
-              "Nudge clássico com miado real do BREU e seletor de emojis",
-              "Friend Cam P2P com duplo consentimento e recorte personalizável"
+              "Links de teleporte SLURL clicáveis direto nas mensagens",
+              "Friend Cam P2P com duplo consentimento e envio de fotos"
+            ]
+          },
+          nudge: {
+            idx: "03 / 06",
+            file: "nudge.png",
+            title: "Nudge clássico com janela tremendo e miado real",
+            desc: "Bateu saudade do MSN? Clique em Nudge para chamar a atenção de um amigo no BREU: a janela chacoalha na tela e toca o miado real do mascote.",
+            bullets: [
+              "Chacoalha a janela de IM e toca som real de miado do BREU",
+              "Trabalha pelo canal silencioso do SL sem poluir quem usa outros viewers",
+              "Funciona tanto no desktop quanto pelo plugin Mobile Companion"
             ]
           },
           local: {
-            idx: "03 / 05",
-            img: "./assets/shot-local.png",
+            idx: "04 / 06",
+            file: "local.png",
             title: "Chat Local, Minimapa e Painel da Land (0% GPU)",
             desc: "Acompanhe o chat da região em canais públicos ou /canal, veja avatares próximos no radar, siga amigos e teleporte para suas landmarks instantaneamente.",
             bullets: [
@@ -85,8 +96,8 @@
             ]
           },
           plugins: {
-            idx: "04 / 05",
-            img: "./assets/shot-plugins.png",
+            idx: "05 / 06",
+            file: "plugins.png",
             title: "Plugins Oficiais Assinados + Mobile Companion",
             desc: "Ative somente o que você usa. Baixe módulos oficiais direto no catálogo interno e leve o BREU para o celular pela sua rede Wi-Fi com QR Code + PIN.",
             bullets: [
@@ -96,10 +107,10 @@
             ]
           },
           profile: {
-            idx: "05 / 05",
-            img: "./assets/shot-profile.png",
+            idx: "06 / 06",
+            file: "profile.png",
             title: "Seu Perfil SL completo dentro da janela principal",
-            desc: "Edite seu Perfil SL, 1ª Vida, Interesses, Grupos e Picks de forma organizada — incluindo upload de foto de perfil gratuito (L$ 0) ou escolha direto do inventário.",
+            desc: "Edite seu Perfil SL, 1ª Vida, Interesses, Grupos e Picks de forma limpa e organizada — incluindo upload de foto gratuito (L$ 0) ou escolha direto do inventário.",
             bullets: [
               "Upload gratuito de foto de perfil (L$ 0) ou seleção do inventário",
               "Contador de caracteres em tempo real e salvamento direto no SL",
@@ -120,7 +131,7 @@
         f4Title: "Rádio da Land & Tocando Agora",
         f4Desc: "Ouça o stream de áudio da região com controle de volume integrado e mostre automaticamente no seu perfil a música que está tocando no seu PC.",
         f5Title: "Social estilo MSN no SL",
-        f5Desc: "Nudge com miado real do BREU, 10 status personalizados, auto-resposta, grupos, teleporte, pagar L$, fila para não-amigos e 5 temas de destaque em tempo real.",
+        f5Desc: "Nudge com miado real do BREU e janela tremendo, 10 status personalizados, auto-resposta, grupos, teleporte, pagar L$, fila para não-amigos e 5 temas em tempo real.",
         f6Title: "Perfil, Inventário & Updates",
         f6Desc: "Edite seu perfil SL, 1ª Vida, Interesses e Picks com upload de foto grátis (L$ 0), leia notecards, gerencie landmarks e atualize o BREU com 1 clique."
       },
@@ -130,11 +141,11 @@
         subtitle: "Zero peso extra: cada módulo é baixado em 1 clique dentro do próprio BREU e verificado por assinatura criptográfica ECDSA P-256.",
         official: "OFICIAL",
         p1Title: "Tradutor Ao Vivo",
-        p1Desc: "100% gratuito com 8 motores neurais (Google, Bing, DeepL fallback e mais) em 29 idiomas. Ative por janela de IM ou Chat Público com memorização automática por contato.",
+        p1Desc: "100% gratuito com 8 motores neurais em 29 idiomas. Ative por janela de IM ou Chat Público com memorização automática por contato.",
         p1Tag1: "29 idiomas",
         p1Tag2: "8 motores grátis",
         p2Title: "BREU Mobile Companion",
-        p2Desc: "Escaneie o QR Code + PIN no seu Wi-Fi e controle o BREU pelo celular: IMs, tradutor, Chat Local com Seguir, rádio da land tocando no celular, Friend Cam, HUDs e Modo Bandeja Silenciosa no PC.",
+        p2Desc: "Escaneie o QR Code + PIN no seu Wi-Fi e controle o BREU pelo celular: IMs, tradutor, Chat Local com Seguir, rádio da land no celular, Friend Cam, HUDs e Modo Bandeja Silenciosa no PC.",
         p2Tag1: "QR + PIN no Wi-Fi",
         p2Tag2: "Bandeja Silenciosa",
         p3Title: "Modo Pânico (Boss Key)",
@@ -186,8 +197,9 @@
 
     en: {
       htmlLang: "en",
+      mascotAlt: "BREU official black cat mascot",
       pageTitle: "BREU — Lightweight & Modern Second Life Messenger",
-      pageDesc: "BREU is a fast, modern messenger for Second Life: IM with live neural translation, 0% GPU in chat mode, 3D Fitting Room, clickable SL HUDs, encrypted P2P Friend Cam, and signed official plugins.",
+      pageDesc: "BREU is a fast, modern messenger for Second Life: IM with live neural translation, classic Nudge with real cat meow, 0% GPU in chat mode, 3D Fitting Room, clickable SL HUDs, encrypted P2P Friend Cam, and signed official plugins.",
       nav: {
         betaTag: "BETA",
         showcase: "Screenshots",
@@ -201,15 +213,13 @@
         platform: "Windows 10 / 11 (64-bit)",
         free: "100% Free",
         title: "The messenger Second Life always deserved.",
-        subtitle: "Chat with friends, stream parcel radio, preview outfits in the 3D Fitting Room, click your SL HUDs, and share encrypted P2P Friend Cam — all at 0% GPU while chatting.",
+        subtitle: "Chat with friends, send Nudges with a real cat meow, stream parcel radio, preview outfits in the 3D Fitting Room, click your SL HUDs, and share encrypted P2P Friend Cam — at 0% GPU while chatting.",
         ctaPrimary: "Download BREU for Windows",
-        ctaSecondary: "Explore the app",
+        ctaSecondary: "See the app screens",
         metaInstaller: "Standalone installer (.exe)",
         metaNoDeps: "Zero extra dependencies",
         metaNotes: "Release notes ↗",
-        stageOnline: "Online in Second Life",
-        pillEngine: "Engine",
-        pillBy: "Created"
+        stageOnline: "Online in Second Life"
       },
       metrics: {
         gpu: "GPU in chat mode",
@@ -220,17 +230,18 @@
       showcase: {
         kicker: "REAL INTERFACE",
         title: "Built to stay open all day.",
-        subtitle: "Razor-sharp 100% square dark UI with zero clutter — blending classic MSN Messenger nostalgia with real Second Life power.",
+        subtitle: "Real BREU screenshots automatically matching your chosen language — clean 100% square dark UI without cluttered nested borders.",
         tabContacts: "Contacts & Status",
-        tabIm: "IM + 3D & Friend Cam",
+        tabIm: "IM + Translator",
+        tabNudge: "Nudge (Meow)",
         tabLocal: "Local Chat & Land",
         tabPlugins: "Plugins & Mobile",
         tabProfile: "Inline Profile",
-        zoomHint: "Click to zoom",
+        zoomHint: "Click the image above to open fullscreen",
         shots: {
           contacts: {
-            idx: "01 / 05",
-            img: "./assets/shot-contacts.png",
+            idx: "01 / 06",
+            file: "contacts.png",
             title: "Contacts, 10 statuses & Now Playing",
             desc: "Pin favorites, spot friends online on BREU, set a personal status message with color emojis, and automatically share what's playing on your PC.",
             bullets: [
@@ -240,19 +251,30 @@
             ]
           },
           im: {
-            idx: "02 / 05",
-            img: "./assets/shot-im.png",
+            idx: "02 / 06",
+            file: "im.png",
             title: "Clean IM with Translator, on-demand 3D & Friend Cam",
             desc: "Chats always open lightweight in pure text mode. Whenever you want, toggle the shared same-region 3D scene or encrypted P2P Friend Cam in one click.",
             bullets: [
               "Inline neural translation per conversation + quick L$ / TP actions",
-              "Classic Nudge with real BREU cat meow and color emoji picker",
-              "Double-consent P2P Friend Cam with customizable crop frame"
+              "Clickable SLURL teleport links right inside chat bubbles",
+              "Double-consent P2P Friend Cam with instant photo snapshots"
+            ]
+          },
+          nudge: {
+            idx: "03 / 06",
+            file: "nudge.png",
+            title: "Classic Nudge with window shake & real cat meow",
+            desc: "Miss classic MSN Messenger? Hit Nudge to get a friend's attention on BREU: their IM window shakes right on screen accompanied by our real BREU cat meow.",
+            bullets: [
+              "Shakes the IM window and plays BREU's authentic cat meow",
+              "Sent silently over SL protocol without spamming non-BREU viewers",
+              "Works seamlessly on desktop and via the Mobile Companion plugin"
             ]
           },
           local: {
-            idx: "03 / 05",
-            img: "./assets/shot-local.png",
+            idx: "04 / 06",
+            file: "local.png",
             title: "Local Chat, Minimap & Land Hub (0% GPU)",
             desc: "Follow region chat and /channel commands, track nearby avatars on the radar, follow friends, and teleport to your favorite landmarks instantly.",
             bullets: [
@@ -262,8 +284,8 @@
             ]
           },
           plugins: {
-            idx: "04 / 05",
-            img: "./assets/shot-plugins.png",
+            idx: "05 / 06",
+            file: "plugins.png",
             title: "Signed Official Plugins + Mobile Companion",
             desc: "Install only what you actually use. Download official modules right from the built-in catalog and use BREU from your phone over Wi-Fi via QR Code + PIN.",
             bullets: [
@@ -273,8 +295,8 @@
             ]
           },
           profile: {
-            idx: "05 / 05",
-            img: "./assets/shot-profile.png",
+            idx: "06 / 06",
+            file: "profile.png",
             title: "Your full SL Profile right inside the main window",
             desc: "Edit your SL Profile, 1st Life, Interests, Groups, and Picks cleanly — including free L$ 0 profile photo uploads or picking directly from inventory.",
             bullets: [
@@ -297,7 +319,7 @@
         f4Title: "Parcel Radio & Now Playing",
         f4Desc: "Listen to the parcel's live music stream with built-in volume controls and automatically display what you're listening to on your PC.",
         f5Title: "MSN-Style Social for SL",
-        f5Desc: "Real cat-meow Nudges, 10 custom statuses, auto-responder, groups, teleports, Pay L$, non-friend inbox queue, and 5 live accent themes.",
+        f5Desc: "Window-shaking Nudges with a real cat meow, 10 custom statuses, auto-responder, groups, teleports, Pay L$, non-friend inbox queue, and 5 live accent themes.",
         f6Title: "Profile, Inventory & Auto-Updates",
         f6Desc: "Edit SL Profile, 1st Life, Interests & Picks with free L$ 0 photo uploads, read notecards, manage landmarks, and update BREU with one click."
       },
@@ -363,8 +385,9 @@
 
     es: {
       htmlLang: "es",
+      mascotAlt: "Mascota oficial de BREU",
       pageTitle: "BREU — Mensajero ligero y moderno para Second Life",
-      pageDesc: "BREU es un mensajero ligero, rápido y moderno para Second Life: IM con traducción neuronal, 0% GPU en modo chat, Probador 3D, HUDs clicables, Friend Cam P2P cifrada y plugins oficiales firmados.",
+      pageDesc: "BREU es un mensajero ligero, rápido y moderno para Second Life: IM con traducción neuronal, zumbido Nudge con maullido real, 0% GPU en modo chat, Probador 3D, HUDs clicables, Friend Cam P2P cifrada y plugins oficiales firmados.",
       nav: {
         betaTag: "BETA",
         showcase: "Capturas",
@@ -378,15 +401,13 @@
         platform: "Windows 10 / 11 (64-bit)",
         free: "100% Gratis",
         title: "El mensajero que Second Life siempre mereció.",
-        subtitle: "Chatea con amigos, escucha la radio de la land, prueba outfits en el Probador 3D, usa tus HUDs y comparte tu Friend Cam P2P cifrada — todo con 0% de GPU en modo chat.",
+        subtitle: "Chatea con amigos, envía zumbidos con maullido real, escucha la radio de la land, prueba outfits en el Probador 3D, usa tus HUDs y comparte tu Friend Cam P2P cifrada — con 0% de GPU en modo chat.",
         ctaPrimary: "Descargar BREU para Windows",
-        ctaSecondary: "Ver la app por dentro",
+        ctaSecondary: "Ver pantallas de la app",
         metaInstaller: "Instalador propio (.exe)",
         metaNoDeps: "Sin dependencias extra",
         metaNotes: "Notas de la versión ↗",
-        stageOnline: "En línea en Second Life",
-        pillEngine: "Motor",
-        pillBy: "Creado"
+        stageOnline: "En línea en Second Life"
       },
       metrics: {
         gpu: "GPU en modo chat",
@@ -397,17 +418,18 @@
       showcase: {
         kicker: "INTERFAZ REAL",
         title: "Diseñado para quedarse abierto todo el día.",
-        subtitle: "Estética oscura 100% cuadrada, nítida y sin distracciones — combinando la nostalgia del MSN con el poder real de Second Life.",
+        subtitle: "Capturas reales de BREU en el idioma que elijas — diseño oscuro limpio, 100% cuadrado y sin exceso de bordes.",
         tabContacts: "Contactos y Estado",
-        tabIm: "IM + 3D y Friend Cam",
+        tabIm: "IM + Traductor",
+        tabNudge: "Zumbido (Nudge)",
         tabLocal: "Chat Local y Land",
         tabPlugins: "Plugins y Móvil",
         tabProfile: "Perfil Integrado",
-        zoomHint: "Clic para ampliar",
+        zoomHint: "Haz clic en la imagen superior para verla en pantalla completa",
         shots: {
           contacts: {
-            idx: "01 / 05",
-            img: "./assets/shot-contacts.png",
+            idx: "01 / 06",
+            file: "contacts.png",
             title: "Contactos, 10 estados y música en vivo",
             desc: "Fija favoritos, identifica quién usa BREU, escribe tu frase personal con emojis y muestra automáticamente lo que estás escuchando en tu PC.",
             bullets: [
@@ -417,19 +439,30 @@
             ]
           },
           im: {
-            idx: "02 / 05",
-            img: "./assets/shot-im.png",
+            idx: "02 / 06",
+            file: "im.png",
             title: "IM limpio con Traductor, 3D bajo demanda y Friend Cam",
             desc: "Los chats abren siempre ligeros en texto puro. Cuando quieras, activa la escena 3D compartida en la misma land o la Friend Cam P2P cifrada con un clic.",
             bullets: [
               "Traducción neuronal por conversación + acciones rápidas de L$ y TP",
-              "Zumbido clásico con maullido real de BREU y selector de emojis",
-              "Friend Cam P2P con doble consentimiento y recorte ajustable"
+              "Enlaces SLURL clicables directamente dentro de los mensajes",
+              "Friend Cam P2P con doble consentimiento y envío de fotos"
+            ]
+          },
+          nudge: {
+            idx: "03 / 06",
+            file: "nudge.png",
+            title: "Zumbido clásico (Nudge) con ventana temblando y maullido real",
+            desc: "¿Extrañabas el MSN? Pulsa Nudge para llamar la atención de un amigo en BREU: la ventana tiembla en pantalla y suena el maullido real de nuestra mascota.",
+            bullets: [
+              "Hace temblar la ventana de IM y reproduce el maullido real de BREU",
+              "Viaja por canal silencioso de SL sin molestar a quienes usan otros visores",
+              "Funciona tanto en escritorio como desde el plugin Mobile Companion"
             ]
           },
           local: {
-            idx: "03 / 05",
-            img: "./assets/shot-local.png",
+            idx: "04 / 06",
+            file: "local.png",
             title: "Chat Local, Minimapa y Panel de Land (0% GPU)",
             desc: "Sigue el chat de la región y comandos /canal, mira avatares cercanos en el radar, sigue amigos y teletranspórtate a tus landmarks al instante.",
             bullets: [
@@ -439,8 +472,8 @@
             ]
           },
           plugins: {
-            idx: "04 / 05",
-            img: "./assets/shot-plugins.png",
+            idx: "05 / 06",
+            file: "plugins.png",
             title: "Plugins Oficiales Firmados + Mobile Companion",
             desc: "Instala solo lo que uses. Descarga módulos oficiales desde el catálogo interno y controla BREU desde tu celular en tu red Wi-Fi con QR + PIN.",
             bullets: [
@@ -450,8 +483,8 @@
             ]
           },
           profile: {
-            idx: "05 / 05",
-            img: "./assets/shot-profile.png",
+            idx: "06 / 06",
+            file: "profile.png",
             title: "Tu Perfil SL completo dentro de la ventana principal",
             desc: "Edita tu Perfil SL, 1ª Vida, Intereses, Grupos y Picks de forma ordenada — incluyendo subida gratuita de foto (L$ 0) o selección directa del inventario.",
             bullets: [
@@ -474,7 +507,7 @@
         f4Title: "Radio de la Land y Escuchando Ahora",
         f4Desc: "Escucha el stream de audio de la parcela con control de volumen integrado y comparte automáticamente la música que suena en tu PC.",
         f5Title: "Social estilo MSN en SL",
-        f5Desc: "Zumbido con maullido real de BREU, 10 estados personalizados, autorespuesta, grupos, teletransporte, pagar L$, cola para no-amigos y 5 temas en tiempo real.",
+        f5Desc: "Zumbido Nudge con maullido real y ventana temblando, 10 estados personalizados, autorespuesta, grupos, teletransporte, pagar L$, cola para no-amigos y 5 temas en tiempo real.",
         f6Title: "Perfil, Inventario y Actualizaciones",
         f6Desc: "Edita tu perfil SL, 1ª Vida, Intereses y Picks con fotos gratis (L$ 0), lee notecards, organiza landmarks y actualiza BREU con 1 clic."
       },
@@ -564,6 +597,10 @@
     return path.split(".").reduce((acc, k) => (acc && acc[k] !== undefined ? acc[k] : null), obj);
   }
 
+  function getShotPath(lang, file) {
+    return `./assets/shots/${lang}/${file}`;
+  }
+
   function applyLanguage(lang) {
     if (!I18N[lang]) lang = "en";
     currentLang = lang;
@@ -573,6 +610,8 @@
     document.title = dict.pageTitle;
     const descMeta = document.querySelector('meta[name="description"]');
     if (descMeta) descMeta.setAttribute("content", dict.pageDesc);
+    const mascotImg = document.getElementById("heroMascotImg");
+    if (mascotImg) mascotImg.alt = dict.mascotAlt;
 
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       const isActive = btn.dataset.lang === lang;
@@ -610,7 +649,7 @@
     const bullets = document.getElementById("shotBullets");
 
     if (img) {
-      img.src = shot.img;
+      img.src = getShotPath(currentLang, shot.file);
       img.alt = shot.title;
     }
     if (badge) badge.textContent = shot.idx;
@@ -626,14 +665,13 @@
     }
   }
 
-  // Lightbox
   function openLightbox() {
     const lb = document.getElementById("lightbox");
     const lbImg = document.getElementById("lightboxImg");
     const lbCap = document.getElementById("lightboxCaption");
     const shot = I18N[currentLang].showcase.shots[currentShot];
     if (!lb || !lbImg || !shot) return;
-    lbImg.src = shot.img;
+    lbImg.src = getShotPath(currentLang, shot.file);
     lbImg.alt = shot.title;
     if (lbCap) lbCap.textContent = `BREU — ${shot.title}`;
     lb.classList.add("open");
@@ -649,7 +687,6 @@
     document.body.style.overflow = "";
   }
 
-  // Live GitHub Release Sync (auto-updates version, link & size whenever a new beta/release ships)
   async function syncLatestRelease() {
     try {
       const res = await fetch("https://api.github.com/repos/armanioller/BREU-releases/releases/latest", {
@@ -678,12 +715,9 @@
           if (shaEl) shaEl.textContent = exeAsset.digest.slice("sha256:".length);
         }
       }
-    } catch {
-      // Fallback constants in HTML already point to the latest verified release.
-    }
+    } catch {}
   }
 
-  // Event wiring
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
   });
