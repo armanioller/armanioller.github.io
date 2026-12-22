@@ -427,7 +427,7 @@ body {
 /* Full-Size Interactive Showcase (No Box-in-Box, Huge Readable Screenshots!) */
 .showcase-tabs {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 2px;
   margin-bottom: 24px;
 }
@@ -1030,7 +1030,7 @@ body {
   .nav-links { display: none; }
   .hero-grid { grid-template-columns: 1fr; gap: 36px; }
   .mascot-img { width: min(320px, 78%); }
-  .showcase-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .showcase-tabs { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
   .showcase-header-bar { grid-template-columns: 1fr; gap: 18px; }
   .shot-canvas img { min-width: 0; width: 100%; }
   .features-grid, .plugins-grid, .security-grid { grid-template-columns: 1fr; }

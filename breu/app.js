@@ -1,9 +1,9 @@
 (() => {
   const RELEASE_FALLBACK = {
-    version: "v1.0.0-beta.22",
-    downloadUrl: "https://github.com/armanioller/BREU-releases/releases/latest/download/BREU-Setup-1.0.0-beta.22.exe",
+    version: "v1.0.0-beta.23",
+    downloadUrl: "https://github.com/armanioller/BREU-releases/releases/latest/download/BREU-Setup-1.0.0-beta.23.exe",
     sizeMb: "73.7 MB",
-    sha256: "ae965944d4b83b02837e9ac4f94c0bd5d08db95c176994b292134a3eab797fdc"
+    sha256: "d221bc35a59dad945234d305cd83430961815f1e1a1c1a99ae001eb00ef44a2e"
   };
 
   const I18N = {
@@ -25,7 +25,7 @@
         platform: "Windows 10 / 11 (64-bit)",
         free: "100% Grátis",
         title: "O mensageiro que o Second Life sempre mereceu.",
-        subtitle: "Converse com amigos, mande Nudges com miado real, ouça a rádio da land, experimente looks no Provador 3D, use suas HUDs e compartilhe sua Friend Cam P2P criptografada — com 0% de GPU no modo chat.",
+        subtitle: "Converse com amigos, mande Nudges com miado real, explore o guia de Destinos SL sem navegador pesado, teste looks no Provador 3D com iluminação PBR e luz giratória 360°, use suas HUDs e compartilhe fotos ou Friend Cam P2P — com 0% de GPU no modo chat.",
         ctaPrimary: "Baixar BREU para Windows",
         ctaSecondary: "Ver telas do app",
         metaInstaller: "Instalador próprio (.exe)",
@@ -49,32 +49,33 @@
         tabLocal: "Chat Local & Land",
         tabPlugins: "Plugins & Mobile",
         tabProfile: "Perfil Integrado",
+        tabDestinations: "Destinos SL",
         zoomHint: "Clique na imagem acima para abrir em tela cheia",
         shots: {
           contacts: {
-            idx: "01 / 06",
+            idx: "01 / 07",
             file: "contacts.png",
-            title: "Contatos, 10 status e música ao vivo",
-            desc: "Organize favoritos, veja quem está online usando BREU, escreva sua frase rápida com emojis e exiba automaticamente a música que está tocando no seu PC.",
+            title: "Contatos, 10 status, música ao vivo e multi-conta",
+            desc: "Organize favoritos, veja quem está online usando BREU, escreva sua frase rápida com emojis, abra outra conta (Alt) com 1 clique e exiba a música do seu PC.",
             bullets: [
               "10 status estilo MSN + frase pessoal com emojis coloridos",
-              "Fila organizada para mensagens offline e de não-amigos",
+              "Atalho 1-clique para abrir outra conta (Alt) simultaneamente",
               "Rádio da land ao vivo e relógio SLT com saldo L$ sempre visível"
             ]
           },
           im: {
-            idx: "02 / 06",
+            idx: "02 / 07",
             file: "im.png",
-            title: "IM limpo com Tradutor, 3D sob demanda e Friend Cam",
-            desc: "As conversas abrem sempre leves em modo texto. Quando quiser, ative a cena 3D compartilhada na mesma land ou a Friend Cam P2P criptografada com 1 clique.",
+            title: "IM limpo com Tradutor, Ctrl+V de fotos, 3D e Friend Cam",
+            desc: "As conversas abrem leves em texto puro com olhinho de confirmação de leitura. Cole fotos via Ctrl+V ou arraste imagens, ative o 3D na mesma land ou ligue a Friend Cam P2P.",
             bullets: [
-              "Tradução neural inline por conversa e envio rápido de L$ / TP",
-              "Links de teleporte SLURL clicáveis direto nas mensagens",
-              "Friend Cam P2P com duplo consentimento e envio de fotos"
+              "Tradução neural inline + Ctrl+V e arrastar-e-soltar imagens no IM",
+              "Cena 3D compartilhada na mesma land funciona até com quem usa Firestorm",
+              "Friend Cam P2P com duplo consentimento e olhinho de visualização"
             ]
           },
           nudge: {
-            idx: "03 / 06",
+            idx: "03 / 07",
             file: "nudge.png",
             title: "Nudge clássico com janela tremendo e miado real",
             desc: "Bateu saudade do MSN? Clique em Nudge para chamar a atenção de um amigo no BREU: a janela chacoalha na tela e toca o miado real do mascote.",
@@ -85,7 +86,7 @@
             ]
           },
           local: {
-            idx: "04 / 06",
+            idx: "04 / 07",
             file: "local.png",
             title: "Chat Local, Minimapa e Painel da Land (0% GPU)",
             desc: "Acompanhe o chat da região em canais públicos ou /canal, veja avatares próximos no radar, siga amigos e teleporte para suas landmarks instantaneamente.",
@@ -96,7 +97,7 @@
             ]
           },
           plugins: {
-            idx: "05 / 06",
+            idx: "05 / 07",
             file: "plugins.png",
             title: "Plugins Oficiais Assinados + Mobile Companion (Rede Local)",
             desc: "Ative somente o que você usa. Baixe módulos oficiais direto no catálogo interno e use o BREU pelo celular na sua própria rede Wi-Fi local (LAN) via QR Code + PIN.",
@@ -107,7 +108,7 @@
             ]
           },
           profile: {
-            idx: "06 / 06",
+            idx: "06 / 07",
             file: "profile.png",
             title: "Seu Perfil SL completo dentro da janela principal",
             desc: "Edite seu Perfil SL, 1ª Vida, Interesses, Grupos e Picks de forma limpa e organizada — incluindo upload de foto gratuito (L$ 0) ou escolha direto do inventário.",
@@ -116,6 +117,17 @@
               "Contador de caracteres em tempo real e salvamento direto no SL",
               "Perfis de amigos abrem em janelas dedicadas amplas e centralizadas"
             ]
+          },
+          destinations: {
+            idx: "07 / 07",
+            file: "destinations.png",
+            title: "Guia de Destinos do Second Life 100% nativo e instantâneo",
+            desc: "Navegue pelas categorias oficiais do SL, filtre por G/M/A, salve favoritos, busque em todo o grid via protocolo UDP nativo e teleporte em 1 clique — sem navegador pesado.",
+            bullets: [
+              "Zero Chromium/WebView: carrega em milissegundos com cache local inteligente",
+              "Busca nativa no grid inteiro do Second Life + suporte direto a colar SLURL",
+              "Teleporte em 1 clique abrindo o Chat Local da nova região automaticamente"
+            ]
           }
         }
       },
@@ -123,17 +135,17 @@
         kicker: "RECURSOS PRINCIPAIS",
         title: "Tudo o que você usa no SL, sem o peso de um viewer gigante.",
         f1Title: "Ultraleve (0% GPU no chat)",
-        f1Desc: "Fique online no Second Life o dia inteiro trabalhando ou jogando outras coisas. O motor OpenGL 3D só liga quando você abre o Provador ou a cena 3D.",
-        f2Title: "Mochila, Provador 3D & HUDs",
-        f2Desc: "Veja todos os itens de cada outfit (skin, shape, alphas, roupas e anexos mesh), experimente no estúdio 3D com partículas orbitantes e clique nas suas HUDs SL.",
+        f1Desc: "Fique online no Second Life o dia inteiro trabalhando ou jogando outras coisas. O motor OpenGL 3D só liga sob demanda e reduz a GPU automaticamente em pose parada.",
+        f2Title: "Provador 3D PBR, Luz 360° & HUDs",
+        f2Desc: "Motor PBR glTF 2.0 com sombras nítidas, câmera suave, controle de luz 360°, Foto HD sem HUDs com 1 clique, partículas reais e clique direto nas suas HUDs do SL.",
         f3Title: "Friend Cam P2P Criptografada",
         f3Desc: "Transmita um recorte ao vivo do seu avatar para amigos pela Internet em P2P com criptografia AES-256-GCM em RAM, duplo consentimento de IP e envio de fotos no IM.",
         f4Title: "Rádio da Land & Tocando Agora",
         f4Desc: "Ouça o stream de áudio da região com controle de volume integrado e mostre automaticamente no seu perfil a música que está tocando no seu PC.",
         f5Title: "Social estilo MSN no SL",
-        f5Desc: "Nudge com miado real do BREU e janela tremendo, 10 status personalizados, auto-resposta, grupos, teleporte, pagar L$, fila para não-amigos e 5 temas em tempo real.",
-        f6Title: "Perfil, Inventário & Updates",
-        f6Desc: "Edite seu perfil SL, 1ª Vida, Interesses e Picks com upload de foto grátis (L$ 0), leia notecards, gerencie landmarks e atualize o BREU com 1 clique."
+        f5Desc: "Nudge com miado real do BREU e janela tremendo, olhinho de leitura, 10 status personalizados, auto-resposta, grupos, teleporte, pagar L$ e 5 temas ao vivo.",
+        f6Title: "Destinos SL, Perfil & Multi-Conta",
+        f6Desc: "Guia nativo de Destinos com busca UDP e teleporte 1-clique, edição de perfil SL com foto grátis (L$ 0), Ctrl+V de fotos no IM, abrir outra conta (Alt) e updates em 1 clique."
       },
       plugins: {
         kicker: "ECOSSISTEMA MODULAR",
@@ -213,7 +225,7 @@
         platform: "Windows 10 / 11 (64-bit)",
         free: "100% Free",
         title: "The messenger Second Life always deserved.",
-        subtitle: "Chat with friends, send Nudges with a real cat meow, stream parcel radio, preview outfits in the 3D Fitting Room, click your SL HUDs, and share encrypted P2P Friend Cam — at 0% GPU while chatting.",
+        subtitle: "Chat with friends, send Nudges with a real cat meow, explore SL Destinations without a heavy browser, try outfits in the PBR 3D Fitting Room with 360° studio lighting, click your SL HUDs, and share photos or P2P Friend Cam — at 0% GPU while chatting.",
         ctaPrimary: "Download BREU for Windows",
         ctaSecondary: "See the app screens",
         metaInstaller: "Standalone installer (.exe)",
@@ -237,32 +249,33 @@
         tabLocal: "Local Chat & Land",
         tabPlugins: "Plugins & Mobile",
         tabProfile: "Inline Profile",
+        tabDestinations: "SL Places",
         zoomHint: "Click the image above to open fullscreen",
         shots: {
           contacts: {
-            idx: "01 / 06",
+            idx: "01 / 07",
             file: "contacts.png",
-            title: "Contacts, 10 statuses & Now Playing",
-            desc: "Pin favorites, spot friends online on BREU, set a personal status message with color emojis, and automatically share what's playing on your PC.",
+            title: "Contacts, 10 statuses, Now Playing & Multi-Account",
+            desc: "Pin favorites, spot friends online on BREU, set a personal status message with color emojis, open another account (Alt) in 1 click, and share what's playing on your PC.",
             bullets: [
               "10 MSN-style statuses + personal message with color emojis",
-              "Clean queue for offline messages and non-friend IMs",
+              "1-click shortcut to launch another SL account (Alt) side by side",
               "Live parcel radio toggle, SLT clock & L$ balance always visible"
             ]
           },
           im: {
-            idx: "02 / 06",
+            idx: "02 / 07",
             file: "im.png",
-            title: "Clean IM with Translator, on-demand 3D & Friend Cam",
-            desc: "Chats always open lightweight in pure text mode. Whenever you want, toggle the shared same-region 3D scene or encrypted P2P Friend Cam in one click.",
+            title: "Clean IM with Translator, Ctrl+V photos, 3D & Friend Cam",
+            desc: "Chats open lightweight in pure text with cat-eye read receipts. Paste or drop images directly into IM, open a shared same-region 3D view, or launch encrypted P2P Friend Cam.",
             bullets: [
-              "Inline neural translation per conversation + quick L$ / TP actions",
-              "Clickable SLURL teleport links right inside chat bubbles",
-              "Double-consent P2P Friend Cam with instant photo snapshots"
+              "Inline neural translation + Ctrl+V & drag-and-drop image sharing",
+              "Shared same-land 3D view works even with friends on Firestorm",
+              "Double-consent P2P Friend Cam with cat-eye read receipts"
             ]
           },
           nudge: {
-            idx: "03 / 06",
+            idx: "03 / 07",
             file: "nudge.png",
             title: "Classic Nudge with window shake & real cat meow",
             desc: "Miss classic MSN Messenger? Hit Nudge to get a friend's attention on BREU: their IM window shakes right on screen accompanied by our real BREU cat meow.",
@@ -273,7 +286,7 @@
             ]
           },
           local: {
-            idx: "04 / 06",
+            idx: "04 / 07",
             file: "local.png",
             title: "Local Chat, Minimap & Land Hub (0% GPU)",
             desc: "Follow region chat and /channel commands, track nearby avatars on the radar, follow friends, and teleport to your favorite landmarks instantly.",
@@ -284,7 +297,7 @@
             ]
           },
           plugins: {
-            idx: "05 / 06",
+            idx: "05 / 07",
             file: "plugins.png",
             title: "Signed Official Plugins + Mobile Companion (Local Wi-Fi)",
             desc: "Install only what you actually use. Download official modules right from the built-in catalog and control BREU from your phone exclusively on your local Wi-Fi network (LAN) via QR Code + PIN.",
@@ -295,7 +308,7 @@
             ]
           },
           profile: {
-            idx: "06 / 06",
+            idx: "06 / 07",
             file: "profile.png",
             title: "Your full SL Profile right inside the main window",
             desc: "Edit your SL Profile, 1st Life, Interests, Groups, and Picks cleanly — including free L$ 0 profile photo uploads or picking directly from inventory.",
@@ -304,6 +317,17 @@
               "Live character counters and instant Second Life sync",
               "Friends' profiles open in wide, centered dedicated windows"
             ]
+          },
+          destinations: {
+            idx: "07 / 07",
+            file: "destinations.png",
+            title: "100% Native, Instant Second Life Destination Guide",
+            desc: "Browse official SL categories, filter by G/M/A maturity, save favorites, search the entire grid over native UDP, and teleport in 1 click — zero sluggish embedded browser.",
+            bullets: [
+              "Zero Chromium/WebView overhead with smart disk + RAM thumbnail cache",
+              "Native grid-wide SL search plus instant SLURL paste-and-teleport",
+              "One-click teleport automatically switches you right into Local Chat"
+            ]
           }
         }
       },
@@ -311,17 +335,17 @@
         kicker: "CORE CAPABILITIES",
         title: "Everything you need in SL, without a heavy viewer.",
         f1Title: "Ultra-Light (0% GPU in chat)",
-        f1Desc: "Stay logged into Second Life all day while working or playing other games. The OpenGL 3D engine only spins up when you open the Fitting Room or 3D view.",
-        f2Title: "Backpack, 3D Fitting Room & HUDs",
-        f2Desc: "Inspect every item in each outfit (skin, shape, alphas, clothing & mesh attachments), preview in the 3D studio with orbiting particles, and click live SL HUDs.",
+        f1Desc: "Stay logged into Second Life all day while working or playing other games. The OpenGL 3D engine only runs on demand and automatically idles cool on static poses.",
+        f2Title: "PBR 3D Fitting Room, 360° Light & HUDs",
+        f2Desc: "glTF 2.0 PBR shading with razor-sharp studio shadows, damped camera orbit, 360° rotatable key light, 1-click HUD-free HD Photo, live particles, and clickable SL HUDs.",
         f3Title: "Encrypted P2P Friend Cam",
         f3Desc: "Stream a live crop of your avatar to friends across the Internet over P2P with in-RAM AES-256-GCM encryption, double-consent IP privacy, and instant photo sharing.",
         f4Title: "Parcel Radio & Now Playing",
         f4Desc: "Listen to the parcel's live music stream with built-in volume controls and automatically display what you're listening to on your PC.",
         f5Title: "MSN-Style Social for SL",
-        f5Desc: "Window-shaking Nudges with a real cat meow, 10 custom statuses, auto-responder, groups, teleports, Pay L$, non-friend inbox queue, and 5 live accent themes.",
-        f6Title: "Profile, Inventory & Auto-Updates",
-        f6Desc: "Edit SL Profile, 1st Life, Interests & Picks with free L$ 0 photo uploads, read notecards, manage landmarks, and update BREU with one click."
+        f5Desc: "Window-shaking Nudges with a real cat meow, cat-eye read receipts, 10 custom statuses, auto-responder, groups, teleports, Pay L$, and 5 live accent themes.",
+        f6Title: "SL Places, Profile & Multi-Account",
+        f6Desc: "Native SL Destination Guide with UDP search & 1-click TP, SL Profile editor with free L$ 0 photo upload, Ctrl+V IM photos, 1-click Alt launch, and auto-updates."
       },
       plugins: {
         kicker: "MODULAR ECOSYSTEM",
@@ -401,7 +425,7 @@
         platform: "Windows 10 / 11 (64-bit)",
         free: "100% Gratis",
         title: "El mensajero que Second Life siempre mereció.",
-        subtitle: "Chatea con amigos, envía zumbidos con maullido real, escucha la radio de la land, prueba outfits en el Probador 3D, usa tus HUDs y comparte tu Friend Cam P2P cifrada — con 0% de GPU en modo chat.",
+        subtitle: "Chatea con amigos, envía zumbidos con maullido real, explora Destinos de SL sin navegador pesado, prueba outfits en el Probador 3D PBR con luz giratoria 360°, usa tus HUDs y comparte fotos o Friend Cam P2P — con 0% de GPU en modo chat.",
         ctaPrimary: "Descargar BREU para Windows",
         ctaSecondary: "Ver pantallas de la app",
         metaInstaller: "Instalador propio (.exe)",
@@ -425,32 +449,33 @@
         tabLocal: "Chat Local y Land",
         tabPlugins: "Plugins y Móvil",
         tabProfile: "Perfil Integrado",
+        tabDestinations: "Destinos SL",
         zoomHint: "Haz clic en la imagen superior para verla en pantalla completa",
         shots: {
           contacts: {
-            idx: "01 / 06",
+            idx: "01 / 07",
             file: "contacts.png",
-            title: "Contactos, 10 estados y música en vivo",
-            desc: "Fija favoritos, identifica quién usa BREU, escribe tu frase personal con emojis y muestra automáticamente lo que estás escuchando en tu PC.",
+            title: "Contactos, 10 estados, música en vivo y multi-cuenta",
+            desc: "Fija favoritos, identifica quién usa BREU, escribe tu frase personal con emojis, abre otra cuenta (Alt) con 1 clic y muestra la música de tu PC.",
             bullets: [
               "10 estados estilo MSN + frase personal con emojis a color",
-              "Bandeja ordenada para mensajes offline y de no-amigos",
+              "Atajo en 1 clic para abrir otra cuenta de SL (Alt) en paralelo",
               "Radio de la land en vivo, reloj SLT y saldo L$ siempre a la vista"
             ]
           },
           im: {
-            idx: "02 / 06",
+            idx: "02 / 07",
             file: "im.png",
-            title: "IM limpio con Traductor, 3D bajo demanda y Friend Cam",
-            desc: "Los chats abren siempre ligeros en texto puro. Cuando quieras, activa la escena 3D compartida en la misma land o la Friend Cam P2P cifrada con un clic.",
+            title: "IM limpio con Traductor, Ctrl+V de fotos, 3D y Friend Cam",
+            desc: "Los chats abren ligeros en texto puro con ojito de confirmación de lectura. Pega o arrastra fotos al IM, abre la escena 3D en la misma land o activa Friend Cam P2P.",
             bullets: [
-              "Traducción neuronal por conversación + acciones rápidas de L$ y TP",
-              "Enlaces SLURL clicables directamente dentro de los mensajes",
-              "Friend Cam P2P con doble consentimiento y envío de fotos"
+              "Traducción neuronal + Ctrl+V y arrastrar-y-soltar imágenes en el IM",
+              "Escena 3D compartida en la misma land incluso con amigos en Firestorm",
+              "Friend Cam P2P con doble consentimiento y ojito de lectura"
             ]
           },
           nudge: {
-            idx: "03 / 06",
+            idx: "03 / 07",
             file: "nudge.png",
             title: "Zumbido clásico (Nudge) con ventana temblando y maullido real",
             desc: "¿Extrañabas el MSN? Pulsa Nudge para llamar la atención de un amigo en BREU: la ventana tiembla en pantalla y suena el maullido real de nuestra mascota.",
@@ -461,7 +486,7 @@
             ]
           },
           local: {
-            idx: "04 / 06",
+            idx: "04 / 07",
             file: "local.png",
             title: "Chat Local, Minimapa y Panel de Land (0% GPU)",
             desc: "Sigue el chat de la región y comandos /canal, mira avatares cercanos en el radar, sigue amigos y teletranspórtate a tus landmarks al instante.",
@@ -472,7 +497,7 @@
             ]
           },
           plugins: {
-            idx: "05 / 06",
+            idx: "05 / 07",
             file: "plugins.png",
             title: "Plugins Oficiales Firmados + Mobile Companion (Red Local)",
             desc: "Instala solo lo que uses. Descarga módulos oficiales desde el catálogo interno y controla BREU desde tu celular exclusivamente en tu red Wi-Fi local (LAN) con QR + PIN.",
@@ -483,7 +508,7 @@
             ]
           },
           profile: {
-            idx: "06 / 06",
+            idx: "06 / 07",
             file: "profile.png",
             title: "Tu Perfil SL completo dentro de la ventana principal",
             desc: "Edita tu Perfil SL, 1ª Vida, Intereses, Grupos y Picks de forma ordenada — incluyendo subida gratuita de foto (L$ 0) o selección directa del inventario.",
@@ -492,6 +517,17 @@
               "Contadores de caracteres en tiempo real y guardado directo en SL",
               "Los perfiles de amigos abren en ventanas amplias y centradas"
             ]
+          },
+          destinations: {
+            idx: "07 / 07",
+            file: "destinations.png",
+            title: "Guía de Destinos de Second Life 100% nativa e instantánea",
+            desc: "Explora categorías oficiales de SL, filtra por G/M/A, guarda favoritos, busca en todo el grid por UDP nativo y teletranspórtate en 1 clic — sin navegador pesado.",
+            bullets: [
+              "Cero Chromium/WebView: carga al instante con caché inteligente en disco y RAM",
+              "Búsqueda nativa en todo Second Life y teletransporte pegando cualquier SLURL",
+              "Teletransporte en 1 clic abriendo automáticamente el Chat Local de la nueva land"
+            ]
           }
         }
       },
@@ -499,17 +535,17 @@
         kicker: "FUNCIONES PRINCIPALES",
         title: "Todo lo que usas en SL, sin el peso de un visor gigante.",
         f1Title: "Ultraligero (0% GPU en chat)",
-        f1Desc: "Mantente en línea en Second Life todo el día mientras trabajas o juegas. El motor OpenGL 3D solo se activa cuando abres el Probador o la vista 3D.",
-        f2Title: "Mochila, Probador 3D y HUDs",
-        f2Desc: "Mira todos los ítems de cada outfit (skin, shape, alphas, ropa y anexos mesh), pruébalo en el estudio 3D con partículas orbitales y haz clic en tus HUDs SL.",
+        f1Desc: "Mantente en línea en Second Life todo el día mientras trabajas o juegas. El motor OpenGL 3D solo se activa bajo demanda y reduce GPU en poses quietas.",
+        f2Title: "Probador 3D PBR, Luz 360° y HUDs",
+        f2Desc: "Motor PBR glTF 2.0 con sombras nítidas, cámara suave, ángulo de luz 360°, Foto HD sin HUDs en 1 clic, partículas reales y tus HUDs de SL clicables.",
         f3Title: "Friend Cam P2P Cifrada",
         f3Desc: "Transmite un recorte en vivo de tu avatar a amigos por Internet en P2P con cifrado AES-256-GCM en RAM, doble consentimiento de IP y envío de fotos en el chat.",
         f4Title: "Radio de la Land y Escuchando Ahora",
         f4Desc: "Escucha el stream de audio de la parcela con control de volumen integrado y comparte automáticamente la música que suena en tu PC.",
         f5Title: "Social estilo MSN en SL",
-        f5Desc: "Zumbido Nudge con maullido real y ventana temblando, 10 estados personalizados, autorespuesta, grupos, teletransporte, pagar L$, cola para no-amigos y 5 temas en tiempo real.",
-        f6Title: "Perfil, Inventario y Actualizaciones",
-        f6Desc: "Edita tu perfil SL, 1ª Vida, Intereses y Picks con fotos gratis (L$ 0), lee notecards, organiza landmarks y actualiza BREU con 1 clic."
+        f5Desc: "Zumbido Nudge con maullido real y ventana temblando, ojito de lectura, 10 estados personalizados, autorespuesta, grupos, TP, pagar L$ y 5 temas en vivo.",
+        f6Title: "Destinos SL, Perfil y Multi-Cuenta",
+        f6Desc: "Guía nativa de Destinos con búsqueda UDP y TP en 1 clic, perfil SL con foto gratis (L$ 0), Ctrl+V de fotos en IM, abrir otra cuenta (Alt) y updates en 1 clic."
       },
       plugins: {
         kicker: "ECOSISTEMA MODULAR",
