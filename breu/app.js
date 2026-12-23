@@ -1,9 +1,9 @@
 (() => {
   const RELEASE_FALLBACK = {
-    version: "v1.0.0-beta.24",
-    downloadUrl: "https://github.com/armanioller/BREU-releases/releases/latest/download/BREU-Setup-1.0.0-beta.24.exe",
+    version: "v1.0.0-beta.25",
+    downloadUrl: "https://github.com/armanioller/BREU-releases/releases/latest/download/BREU-Setup-1.0.0-beta.25.exe",
     sizeMb: "73.7 MB",
-    sha256: "d5212d01eb284f08899d0a1db7e1552001719c78e555a2b6858387549a820c39"
+    sha256: "69c48c10cb726b705439f3c01c8d497acc9f27fd2b1b632dc276afca8601665a"
   };
 
   const I18N = {
